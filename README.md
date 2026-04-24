@@ -23,7 +23,3 @@ For environment variables, it will create a `bundler-define.json` file and check
 
 ## Production
 
-The app is served by cloudflare and uses `cf_build.sh` to build from a specific branch.
-Pushing branch `testnet-pages` or `mainnet-pages` will automatically build and deploy to cloudflare.
-
-To build for nodejs run `npm run build-prod:node`.
